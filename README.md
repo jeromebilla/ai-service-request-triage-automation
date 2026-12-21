@@ -199,19 +199,6 @@ It was developed as an independent portfolio project to explore how AI can suppo
 
 ## 11. Application Screenshots
 
----
-
-**Repository:** [ServiceFlow AI on GitHub](https://github.com/jeromebilla/ai-service-request-triage-automation)
- 
- 
- 
- 
-
-
-\## 4. Application Screenshots
-
-
-
 The following screenshots demonstrate the working application and its main capabilities.
 
 
@@ -287,14 +274,6 @@ Demonstrates the recording of request activity, actions and timestamps.
 Outlines human oversight, AI limitations, responsible use and governance considerations.
 
 
+---
 
-\## 5. High-Level Solution Architecture
-
-
-
-
-
-
-
-
-
+**Repository:** [ServiceFlow AI on GitHub](https://github.com/jeromebilla/ai-service-request-triage-automation)
